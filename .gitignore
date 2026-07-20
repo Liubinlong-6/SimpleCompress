@@ -1,0 +1,12 @@
+# FFmpeg 可执行文件（体积大，请自行下载，不纳入仓库）
+ffmpeg/
+
+# 视频文件（体积大且是个人素材，不纳入仓库）
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Windows 系统文件
+Thumbs.db
+desktop.ini
